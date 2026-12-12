@@ -1,0 +1,185 @@
+/* ---------- Reset and base ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Baloo Bhai 2', cursive, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+    background: #111 url("../images/bg1.jpg") center / cover no-repeat;
+    /* Background photo from Pixabay */
+    min-height: 100vh;
+}
+
+/* ---------- Header ---------- */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 40px;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.logo {
+    text-align: center;
+    font-size: 12px;
+}
+
+.logo img {
+    display: block;
+    height: 50px;
+    width: 75px;
+    object-fit: contain;
+    margin: 0 auto;
+    filter: invert(100%);
+}
+
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 13px;
+}
+
+.navbar li a:hover,
+.navbar li a:focus {
+    text-decoration: underline;
+    color: rgb(170, 178, 178);
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    font-family: inherit;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 6px 16px;
+    border: 2px solid grey;
+    border-radius: 8px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: rgb(49, 44, 44);
+}
+
+/* ---------- Registration form ---------- */
+.hero {
+    padding: 60px 90px;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 18px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.container h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select {
+    font-family: inherit;
+    display: block;
+    width: 100%;
+    padding: 6px 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.form-group input.invalid,
+.form-group select.invalid {
+    border-color: #ff6b6b;
+}
+
+.error {
+    display: block;
+    min-height: 16px;
+    margin-top: 2px;
+    color: #ff9a9a;
+    font-size: 13px;
+}
+
+.container .btn {
+    display: block;
+    margin: 16px auto 0;
+    padding: 6px 28px;
+}
+
+.success {
+    text-align: center;
+    color: #8be28b;
+    min-height: 20px;
+    margin: 12px 0 0;
+}
+
+/* ---------- Info sections ---------- */
+.info {
+    padding: 30px 90px;
+    max-width: 800px;
+}
+
+.info h2 {
+    margin: 0 0 6px;
+}
+
+.info p {
+    margin: 0;
+}
+
+/* ---------- Tablet and phone ---------- */
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .hero,
+    .info {
+        padding: 30px 20px;
+    }
+
+    .container {
+        margin: 0 auto;
+    }
+}
